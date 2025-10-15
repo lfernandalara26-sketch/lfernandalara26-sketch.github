@@ -1,0 +1,127 @@
+/* Estilos generales */
+body {
+  font-family: monospace;
+  margin: 0;
+  background-image: url(Contabilidad.png);
+  color: #7a5ff3;
+}
+
+/* Encabezado */
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4b7bec;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 0 0 20px 20px;
+}
+
+.encabezado h1 {
+  margin: 0;
+}
+
+.boton-apuntes {
+  background-color: white;
+  color: #4b7bec;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton-apuntes:hover {
+  background-color: #d6e0ff;
+}
+
+/* Página principal */
+.contenido {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.definicion {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.definiciones-extra {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.item {
+  background: white;
+  border-radius: 20px;
+  padding: 10px 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.item summary {
+  font-weight: bold;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 15px;
+  transition: background 0.3s;
+}
+
+.item summary:hover {
+  background: #e6ecff;
+}
+
+.item p {
+  margin: 10px;
+  text-align: justify;
+}
+
+/* Página de apuntes */
+.apuntes-contenido {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.explicacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.texto {
+  flex: 1;
+  text-align: justify;
+}
+
+.imagen-lado {
+  flex: 1;
+  text-align: center;
+}
+
+.img-redonda {
+  width: 90%;
+  border-radius: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Imagen inferior */
+.imagen-inferior {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.imagen-inferior img {
+  width: 50%;
+  border-radius: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
